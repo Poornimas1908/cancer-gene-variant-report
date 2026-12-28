@@ -1,10 +1,10 @@
-# Hereditary Cancer Gene Variant Interpretation (chr17)k
+# Hereditary Cancer Gene Variant Interpretation (chr17)
 
 A Python tool that takes germline variants (VCF), annotates them, applies a simplified
 ACMG/AMP-style points system, validates the rules against ClinVar, and writes a one-page PDF report.
 
 **Genes:** BRCA1, TP53, NF1, RAD51C, RAD51D, BRIP1, ERBB2 (all on chromosome 17, GRCh38)
-**Sample:** HG003 (GIAB reference individual), ex6T6TZX66XCX6X6ls from my earlier
+**Sample:** HG003 (GIAB reference individual), exome calls from my earlier
 [germline pipeline project](https://github.com/Poornimas1908/hg003-chr17-germline-pipeline)
 
 > **Educational and research demonstration only. Not a clinical test.**
